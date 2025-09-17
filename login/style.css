@@ -1,0 +1,91 @@
+body {
+  background-image: url('../images/background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  position: relative;
+  background-color:transparent; 
+  padding: 20px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 0 15px rgba(236, 236, 236, 0);
+}
+
+
+
+ 
+  
+
+/* Form fields */
+.BoxGmailText, .BoxPassText {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.BoxGmailText label,
+.BoxPassText label {
+  width: 120px;
+  font-weight: bold;
+  color: #6f6d6d;
+}
+
+.BoxGmailText input,
+.BoxPassText input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #a53535;
+  border-radius: 5px;
+  background-color: #2f2f2e;
+  color: white;
+}
+
+/* Buttons group */
+.button-group {
+  display: flex;
+  justify-content: space-between; /* Log In left, Cancel right */
+  margin-top: 20px;
+}
+
+.button-group button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Login button */
+.button-group button[type="submit"] {
+  background-color: #232528;
+  color: rgba(207, 41, 41, 0.507);
+}
+.button-group button[type="submit"]:hover {
+  background-color: #631e1e;
+}
+
+
+/* Cancel button */
+.button-group button[type="button"] {
+  background-color: #232528;
+  color: rgba(207, 41, 41, 0.507);
+}
+.button-group button[type="button"]:hover {
+  background-color: #631e1e;
+}
+
+#login-message {
+  color: rgb(164, 140, 140);
+  font-weight: bold;
+  margin-top: 10px;
+}
+

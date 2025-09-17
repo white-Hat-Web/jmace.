@@ -1,0 +1,197 @@
+/* === Base Styles === */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background-color: #737573;
+}
+
+img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(126, 124, 124, 0.5);
+  height: auto;
+  display: block;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #5f5264;
+  color: #101010;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #42194d9b;
+}
+
+/* === Section Layout === */
+.section-content {
+  padding: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.section-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #f0f0f0;
+}
+
+/* === Highlight Photo === */
+.highlight-photo {
+  position: relative;
+  width: 60%;
+  max-width: 200px;
+  margin: 20px auto;
+  border-radius: 90px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgb(138, 136, 139);
+}
+
+.highlight-photo img {
+  width: 100%;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.highlight-photo:hover img {
+  transform: scale(1.25);
+}
+
+/* === About Section === */
+.about-img {
+  position: relative;
+  width: 60%;
+  max-width: 200px;
+  margin: 20px auto;
+  border-radius: 90px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgb(69, 58, 74);
+}
+
+.about-img img {
+  width: 100%;
+  display: block;
+  transition: transform 0.8s ease;
+}
+
+.about-img:hover img {
+  transform: scale(1.25);
+}
+
+/* === Gallery Layout (Used in Achievements & Hobbies) === */
+.gallery-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.gallery-item {
+  width: 150px;
+  border-radius: 48%;
+  height: 200px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.985);
+  transition: transform 0.4s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+.gallery-item img:hover {
+  transform: scale(1.1);
+}
+
+/* === Home Section === */
+#home h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin-bottom: 4rem;
+  color: #fff;
+  background: linear-gradient(90deg, #332d2d, #78596a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Orbitron', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* === Achievements Section === */
+#achievements {
+  padding: 100px;
+  text-align: center;
+}
+
+#achievements h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #302a2a;
+}
+
+.CaptionAchievement {
+  background: rgba(46, 42, 42, 0.6);
+  color: rgb(196, 189, 189) !important;
+  padding: 15px;
+}
+
+/* === Hobbies Section === */
+#hobbies {
+  padding: 100px;
+  text-align: center;
+}
+
+#hobbies h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.Caption-ILoveArt {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  width: 100%;
+}
+
+/* === Contact Section === */
+.CaptionGmail {
+  background: rgba(43, 42, 42, 0.6);
+  color: rgba(0, 255, 13, 0.8) !important;
+  padding: 15px;
+}
+
+/* === Back Button === */
+.back-button {
+  margin-top: 30px;
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #666;
+}
